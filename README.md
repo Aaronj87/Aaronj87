@@ -2,7 +2,7 @@
 
 AI Automation Specialist and AI Agent Developer
 
-I build practical AI automation tools in Python. Seventeen years in logistics and freight operations taught me where manual work actually piles up, and my projects focus on that: workflow automation, agent tooling, and the checks that keep AI systems honest.
+I build practical AI automation tools in Python. My work is hands-on: intelligent agents, AI-powered applications, and automated workflows built through independent projects, using Python, LLM integration, APIs, retrieval-augmented generation (RAG), and human-in-the-loop automation. My projects focus on workflow automation, agent tooling, and the checks that keep AI systems honest, aimed at practical, reliable solutions to business challenges.
 
 I am looking for remote employment and contract opportunities in AI automation, AI agent development, and AI implementation.
 
@@ -20,11 +20,11 @@ I am looking for remote employment and contract opportunities in AI automation, 
 - **Languages and frameworks:** Python, Flask, FastAPI, SQLite, pytest
 - **AI work:** agent development, LLM integration, RAG pipelines, Model Context Protocol (MCP), OpenAI API
 - **Automation:** n8n, Zapier, Make
-- **Operations:** testing, troubleshooting, and process analysis from 17 years in logistics and freight
+- **Operations:** testing, troubleshooting, and process analysis from a background in logistics and freight operations
 
 ## Background
 
-- Logistics and freight operations since 2009, currently at ClarkDietrich, where my work centers on systems and process improvement.
+- Currently at ClarkDietrich, working in logistics and freight operations with a focus on systems and process improvement. Previously at Estes Express Lines.
 - Artificial Intelligence coursework in progress at Youngstown State University.
 - OpenAI Academy certifications, earned December 2026: AI Foundations, Applied AI Foundations, Agents and Workflows, Build with Retrieval-Augmented Generation, Scope AI Solutions, and Apply AI at Work.
 
