@@ -2,9 +2,13 @@
 
 AI Automation Specialist and AI Agent Developer
 
-I build practical AI automation tools in Python. My work is hands-on: intelligent agents, AI-powered applications, and automated workflows built through independent projects, using Python, LLM integration, APIs, retrieval-augmented generation (RAG), and human-in-the-loop automation. My projects focus on workflow automation, agent tooling, and the checks that keep AI systems honest, aimed at practical, reliable solutions to business challenges.
+I build AI automation tools and agent-based systems using Python. I'm particularly interested in making AI agents more reliable, useful, and easier to manage in real-world applications.
 
-I am looking for remote employment and contract opportunities in AI automation, AI agent development, and AI implementation.
+My projects cover workflow automation, MCP integration, agent observability, memory management, security, model evaluation, and RAG debugging.
+
+I focus on building practical software with working features, clear documentation, and automated testing. Simulated data is clearly identified in project demos.
+
+I'm currently open to remote opportunities in AI automation, AI agent development, and LLM integration, including full-time and contract work.
 
 ## Projects
 
