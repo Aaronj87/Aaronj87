@@ -4,7 +4,7 @@ AI Automation Specialist and AI Agent Developer
 
 I build AI automation tools and agent-based systems using Python. I'm particularly interested in making AI agents more reliable, useful, and easier to manage in real-world applications.
 
-My projects cover workflow automation, MCP integration, agent observability, memory management, security, model evaluation, and RAG debugging.
+My projects cover workflow automation, agent observability, and policy checks for AI agent actions.
 
 I focus on building practical software with working features, clear documentation, and automated testing. Simulated data is clearly identified in project demos.
 
@@ -13,11 +13,8 @@ I'm currently open to remote opportunities in AI automation, AI agent developmen
 ## Projects
 
 - **BellowsFlow**: a local visual workflow builder for AI business processes, with simulation mode, human approvals, and per-node run records.
-- **MCPDocket**: a workbench for MCP servers. Connect to a server, discover its tools, call them, and save test suites.
 - **ToolTriage**: a policy gateway that checks AI agent actions before they run, with risk scoring and human approvals.
 - **TraceDeck**: session replay and failure analysis for AI agents, including loop detection.
-- **PassageProbe**: a debugging and evaluation bench for RAG pipelines, with retrieval metrics and citation checks.
-- **ModelWeighIn**: benchmarking of local and cloud models on practical business tasks, scored for reliability and cost.
 
 ## Skills
 
